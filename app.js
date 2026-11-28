@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id);
 $('year').textContent=new Date().getFullYear();
 // Set this to the deployed Google Apps Script Web App URL (see README).
-const SHEETS_API_URL='PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
+const SHEETS_API_URL='https://script.google.com/macros/s/AKfycbwMzfPDF9OnO4cgg-yQfuTo3UNUw7TBi9BBRPJvbdrHCQHNc9R8ubc-lU2ZsKVTvADd1Q/exec';
 const modal=$('loginModal'),dashboard=$('dashboard');
 let phone='',range='daily',installPrompt=null,clientReports=null;
 function toast(msg){const t=$('installToast');t.textContent=msg;t.hidden=false;setTimeout(()=>t.hidden=true,4500)}
